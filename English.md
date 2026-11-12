@@ -107,6 +107,7 @@
 | bypass                | 绕过，旁路                                                 |
 | backbone              | 主干，基础，算法中，一般指基础网络结构                     |
 | barometer             | 气压计                                                     |
+| billion               | 十亿                                                       |
 
 ## C
 
@@ -203,6 +204,7 @@
 | CFP-FP                          | Celebrities in Frontal-Profile, 名人正面、侧面数据集                 |
 | cluttered                       | 杂乱的                                                               |
 | CAN PDU(CAN Protocol Data Unit) | 实际 CAN 帧的 8 字节数据                                             |
+| crude                           | 原油                                                                 |
 
 ## D
 
@@ -274,6 +276,7 @@
 | DSD(Diagnostic Service Dispatcher)    | 诊断服务调度,DSD是DSP和DSL之间的桥梁                   |
 | DSP(Diagnostic Service Processor)     | 诊断服务处理                                           |
 | degraded                              | 降级，退化的                                           |
+| devoted to                            | 致力于                                                 |
 
 ## E
 
@@ -349,25 +352,26 @@
 
 ## G
 
-| 单词       | 释义                                 |
-| ---------- | ------------------------------------ |
-| go through | 经历                                 |
-| gist       | 要领、要旨                           |
-| grasp      | 掌握                                 |
-| go on to   | 进入                                 |
-| gradually  | 逐步地                               |
-| Graduate   | 毕业的                               |
-| gadget     | 小工具                               |
-| glitch     | 差错，小毛病                         |
-| gradient   | 梯度                                 |
-| governor   | 调节器                               |
-| Gadget     | 小工具                               |
-| glossary   | 术语                                 |
-| guru       | 大师                                 |
-| genderage  | gender age，性别，年龄，人工智能领域 |
-| gundam     | 高达，机动战士                       |
-| guidance   | 指导                                 |
-| Gyroscope  | 陀螺仪，回转仪                       |
+| 单词       | 释义                                                                                |
+| ---------- | ----------------------------------------------------------------------------------- |
+| go through | 经历                                                                                |
+| gist       | 要领、要旨                                                                          |
+| grasp      | 掌握                                                                                |
+| go on to   | 进入                                                                                |
+| gradually  | 逐步地                                                                              |
+| Graduate   | 毕业的                                                                              |
+| gadget     | 小工具                                                                              |
+| glitch     | 差错，小毛病                                                                        |
+| gradient   | 梯度                                                                                |
+| governor   | 调节器                                                                              |
+| Gadget     | 小工具                                                                              |
+| glossary   | 术语                                                                                |
+| guru       | 大师                                                                                |
+| genderage  | gender age，性别，年龄，人工智能领域                                                |
+| gundam     | 高达，机动战士                                                                      |
+| guidance   | 指导                                                                                |
+| Gyroscope  | 陀螺仪，回转仪                                                                      |
+| GGUF       | GPT-Generated Unified Format：是 llama.cpp 的模型封装：权重+词表+元数据打成一个文件 |
 
 ## H
 
@@ -508,6 +512,7 @@
 | megatron                 | 威震天                                                                                       |
 | monolithic               | 完整的，庞大的                                                                               |
 | Magneto                  | 磁发电机, Magneto meter 磁传感器                                                             |
+| million                  | 百万                                                                                         |
 
 ## N
 
@@ -789,63 +794,65 @@
 
 ## T
 
-| 单词                               | 释义                                 |
-| ---------------------------------- | ------------------------------------ |
-| tile                               | 磁砖，瓦片                           |
-| tiled                              | 平铺                                 |
-| tilde                              | 波浪号                               |
-| trivial                            | 不重要的                             |
-| thrashing                          | 颠簸                                 |
-| to conclude                        | 总结                                 |
-| territory                          | 领域                                 |
-| transcende                         | 超越                                 |
-| take off                           | 脱掉                                 |
-| transparency                       | 透明度                               |
-| ties                               | 打包                                 |
-| Test Access Ports (TAPs)           | JTAG 的核心                          |
-| truncated                          | 被截断                               |
-| tantalum                           | 鉭                                   |
-| tantalum capacitor                 | 鉭電容                               |
-| then                               | 当时                                 |
-| trimming                           | 修整、切边                           |
-| thereupon                          | 因此                                 |
-| traversal                          | 遍历                                 |
-| triple quotes                      | 三引号                               |
-| threshold                          | 阈值                                 |
-| transform                          | 变换                                 |
-| transfer function                  | 传递函数                             |
-| tuple                              | 元组                                 |
-| Thus far                           | 到目前为止                           |
-| tales                              | 故事                                 |
-| toolkit                            | 工具箱                               |
-| truncation                         | 截断                                 |
-| topological information            | 拓扑信息                             |
-| transceiver                        | 收发机                               |
-| trimming whitespace                | 删除空格                             |
-| trick                              | 诡计、技巧                           |
-| theory                             | 学说，理论                           |
-| trivial                            | 琐碎的                               |
-| topology                           | 拓扑                                 |
-| texture                            | 纹理                                 |
-| transformations                    | 转变                                 |
-| transactionally                    | 事务性的                             |
-| turnaround period                  | 周转期                               |
-| this way                           | 这样                                 |
-| transient respone                  | 瞬态响应                             |
-| throttle                           | 节气门，风门，压制                   |
-| thermal trip                       | 热阀门，热力阀门                     |
-| transaction                        | 事务                                 |
-| transaction layer                  | 事务层                               |
-| tensor                             | 张量，通常是指维度大于等于四维的数据 |
-| transpose                          | 转置，矩阵的转置                     |
-| twofold                            | 双重的                               |
-| tricky                             | 棘手，难办的                         |
-| temperature                        | 温度                                 |
-| telemetry                          | 遥测                                 |
-| TL,DL                              | 太长了，读不下去了                   |
-| tone                               | 音调                                 |
-| TPDU(Transport Protocol Data Unit) | ISO-TP 分段后的数据单元              |
-| Triangle                           | 三角形                               |
+| 单词                               | 释义                                           |
+| ---------------------------------- | ---------------------------------------------- |
+| tile                               | 磁砖，瓦片                                     |
+| tiled                              | 平铺                                           |
+| tilde                              | 波浪号                                         |
+| trivial                            | 不重要的                                       |
+| thrashing                          | 颠簸                                           |
+| to conclude                        | 总结                                           |
+| territory                          | 领域                                           |
+| transcende                         | 超越                                           |
+| take off                           | 脱掉                                           |
+| transparency                       | 透明度                                         |
+| ties                               | 打包                                           |
+| Test Access Ports (TAPs)           | JTAG 的核心                                    |
+| truncated                          | 被截断                                         |
+| tantalum                           | 鉭                                             |
+| tantalum capacitor                 | 鉭電容                                         |
+| then                               | 当时                                           |
+| trimming                           | 修整、切边                                     |
+| thereupon                          | 因此                                           |
+| traversal                          | 遍历                                           |
+| triple quotes                      | 三引号                                         |
+| threshold                          | 阈值                                           |
+| transform                          | 变换                                           |
+| transfer function                  | 传递函数                                       |
+| tuple                              | 元组                                           |
+| Thus far                           | 到目前为止                                     |
+| tales                              | 故事                                           |
+| toolkit                            | 工具箱                                         |
+| truncation                         | 截断                                           |
+| topological information            | 拓扑信息                                       |
+| transceiver                        | 收发机                                         |
+| trimming whitespace                | 删除空格                                       |
+| trick                              | 诡计、技巧                                     |
+| theory                             | 学说，理论                                     |
+| trivial                            | 琐碎的                                         |
+| topology                           | 拓扑                                           |
+| texture                            | 纹理                                           |
+| transformations                    | 转变                                           |
+| transactionally                    | 事务性的                                       |
+| turnaround period                  | 周转期                                         |
+| this way                           | 这样                                           |
+| transient respone                  | 瞬态响应                                       |
+| throttle                           | 节气门，风门，压制                             |
+| thermal trip                       | 热阀门，热力阀门                               |
+| transaction                        | 事务                                           |
+| transaction layer                  | 事务层                                         |
+| tensor                             | 张量，通常是指维度大于等于四维的数据           |
+| transpose                          | 转置，矩阵的转置                               |
+| twofold                            | 双重的                                         |
+| tricky                             | 棘手，难办的                                   |
+| temperature                        | 温度                                           |
+| telemetry                          | 遥测                                           |
+| TL,DL                              | 太长了，读不下去了                             |
+| tone                               | 音调                                           |
+| TPDU(Transport Protocol Data Unit) | ISO-TP 分段后的数据单元                        |
+| Triangle                           | 三角形                                         |
+| tempted                            | 想做...的,希望做的, be tempted to : 忍不住去做 |
+| trillion                           | 万亿                                           |
 
 ## U
 
