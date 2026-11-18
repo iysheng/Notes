@@ -205,6 +205,7 @@
 | cluttered                       | 杂乱的                                                               |
 | CAN PDU(CAN Protocol Data Unit) | 实际 CAN 帧的 8 字节数据                                             |
 | crude                           | 原油                                                                 |
+| chassis                         | 底盘                                                                 |
 
 ## D
 
@@ -454,6 +455,7 @@
 | Internal Representation(IR)              | 内部表示,内在表征                                            |
 | ITCM(Instruction Tightly-Coupled Memory) | 指令紧耦合寄存器(存储指令代码、低延迟、0等待周期，可配置ECC) |
 | DTCM(Data Tightly-Coupled Memory)        | 数据紧耦合寄存器(存储数据、0等待周期、低延迟、可配置ECC)     |
+| iterative                                | 反复的、迭代的                                               |
 
 ## K
 
@@ -513,6 +515,7 @@
 | monolithic               | 完整的，庞大的                                                                               |
 | Magneto                  | 磁发电机, Magneto meter 磁传感器                                                             |
 | million                  | 百万                                                                                         |
+| methodologies            | 方法论                                                                                       |
 
 ## N
 
@@ -643,67 +646,69 @@
 
 ## R
 
-| 单词                                      | 释义                           |
-| ----------------------------------------- | ------------------------------ |
-| recipient                                 | 接收者、收信                   |
-| resemble                                  | 像...，类似于                  |
-| referred                                  | 参考                           |
-| retain                                    | 保留                           |
-| resolve                                   | 解析                           |
-| solve                                     | 解决                           |
-| retrieve                                  | 取回                           |
-| reverse                                   | 反向的                         |
-| resolution                                | 分辨率                         |
-| relay                                     | 中继                           |
-| reputation                                | 名声、声誉                     |
-| restrict                                  | 限制                           |
-| refer to                                  | 参考，指                       |
-| roughly                                   | 大致                           |
-| roughtly speaking                         | 粗略的说                       |
-| refactor                                  | 重构                           |
-| radio button                              | 单选按钮                       |
-| render                                    | 提供                           |
-| routinely                                 | 常规的                         |
-| revised                                   | 修订                           |
-| release candidate                         | RC，发布的候选人               |
-| reception                                 | 接收、接待                     |
-| routine                                   | 常規的、程序                   |
-| resolving                                 | 解析                           |
-| rotary                                    | 旋转的                         |
-| radio                                     | 比率                           |
-| resume                                    | 中断后继续恢复                 |
-| reproduce                                 | 再生、复制                     |
-| Reduced media-independent interface: RMII | 精简的 MII 接口                |
-| reference                                 | 参考文献                       |
-| rotate                                    | 旋转                           |
-| relinquish                                | 放弃                           |
-| resist                                    | 抵抗                           |
-| rickety                                   | 摇摇欲坠的                     |
-| remedy                                    | 改进，补偿                     |
-| reconcile                                 | 调和                           |
-| replicate                                 | 复制                           |
-| RFU                                       | reserved for future 为将来保留 |
-| regex                                     | 正则表达式                     |
-| round brackets                            | 圆括号                         |
-| refactor                                  | 重构                           |
-| RMSR(Root Mean Squared Error)             | 均方根误差                     |
-| RMS                                       | 均方根                         |
-| resembles                                 | 复用，看起来像                 |
-| raster                                    | 光栅                           |
-| realm                                     | 领域                           |
-| react                                     | 做出反应                       |
-| radio button                              | 单选按钮                       |
-| roundup                                   | 回顾，汇总                     |
-| review                                    | 回顾，评审                     |
-| residual                                  | 残差                           |
-| reconsider                                | 重新考虑                       |
-| requirements                              | 需要的东西                     |
-| resembles                                 | 类似                           |
-| RHS                                       | right-hand side 右边数据       |
-| remedy                                    | 补救                           |
-| retro                                     | 复古                           |
-| respective                                | 各自的                         |
-| roll                                      | 卷（上下，横滚）               |
+| 单词                                      | 释义                                           |
+| ----------------------------------------- | ---------------------------------------------- |
+| recipient                                 | 接收者、收信                                   |
+| resemble                                  | 像...，类似于                                  |
+| referred                                  | 参考                                           |
+| retain                                    | 保留                                           |
+| resolve                                   | 解析                                           |
+| solve                                     | 解决                                           |
+| retrieve                                  | 取回                                           |
+| reverse                                   | 反向的                                         |
+| resolution                                | 分辨率                                         |
+| relay                                     | 中继                                           |
+| reputation                                | 名声、声誉                                     |
+| restrict                                  | 限制                                           |
+| refer to                                  | 参考，指                                       |
+| roughly                                   | 大致                                           |
+| roughtly speaking                         | 粗略的说                                       |
+| refactor                                  | 重构                                           |
+| radio button                              | 单选按钮                                       |
+| render                                    | 提供                                           |
+| routinely                                 | 常规的                                         |
+| revised                                   | 修订                                           |
+| release candidate                         | RC，发布的候选人                               |
+| reception                                 | 接收、接待                                     |
+| routine                                   | 常規的、程序                                   |
+| resolving                                 | 解析                                           |
+| rotary                                    | 旋转的                                         |
+| radio                                     | 比率                                           |
+| resume                                    | 中断后继续恢复                                 |
+| reproduce                                 | 再生、复制                                     |
+| Reduced media-independent interface: RMII | 精简的 MII 接口                                |
+| reference                                 | 参考文献                                       |
+| rotate                                    | 旋转                                           |
+| relinquish                                | 放弃                                           |
+| resist                                    | 抵抗                                           |
+| rickety                                   | 摇摇欲坠的                                     |
+| remedy                                    | 改进，补偿                                     |
+| reconcile                                 | 调和                                           |
+| replicate                                 | 复制                                           |
+| RFU                                       | reserved for future 为将来保留                 |
+| regex                                     | 正则表达式                                     |
+| round brackets                            | 圆括号                                         |
+| refactor                                  | 重构                                           |
+| RMSR(Root Mean Squared Error)             | 均方根误差                                     |
+| RMS                                       | 均方根                                         |
+| resembles                                 | 复用，看起来像                                 |
+| raster                                    | 光栅                                           |
+| realm                                     | 领域                                           |
+| react                                     | 做出反应                                       |
+| radio button                              | 单选按钮                                       |
+| roundup                                   | 回顾，汇总                                     |
+| review                                    | 回顾，评审                                     |
+| residual                                  | 残差                                           |
+| reconsider                                | 重新考虑                                       |
+| requirements                              | 需要的东西                                     |
+| resembles                                 | 类似                                           |
+| RHS                                       | right-hand side 右边数据                       |
+| remedy                                    | 补救                                           |
+| retro                                     | 复古                                           |
+| respective                                | 各自的                                         |
+| roll                                      | 卷（上下，横滚）                               |
+| REST                                      | Representational State Transfer:表现层状态转移 |
+| rcl(robot client layer)                   | ROS 客户端层                                   |
 
 ## S
 
@@ -791,6 +796,7 @@
 | stroke                 | 笔画                                                                    |
 | synopsis               | 概要，大纲，梗概                                                        |
 | SDU(Service Data Unit) | 服务数据单元,同一协议层之间传递的用户服务数据（未经本层处理的原始数据） |
+| spawn                  | 大量生产                                                                |
 
 ## T
 
@@ -853,6 +859,7 @@
 | Triangle                           | 三角形                                         |
 | tempted                            | 想做...的,希望做的, be tempted to : 忍不住去做 |
 | trillion                           | 万亿                                           |
+| twist                              | 旋转                                           |
 
 ## U
 
@@ -876,6 +883,7 @@
 | UDC             | USB device controller 和之对应的是 UHC（USB host controller）                                |
 | URC             | Unsolicited Result Code ，非请求结果码，无法主机发送AT请求指令，模块主动向主机上报的消息事件 |
 | ultra           | 超声波雷达                                                                                   |
+| URI             | 统一资源描述符                                                                               |
 
 ## V
 
@@ -885,6 +893,7 @@
 | villain | 恶棍、反派人物、淘气鬼 |
 | Village | 村子                   |
 | vertex  | 顶点 V，图论中的概念   |
+| vital   | 常用的                 |
 
 ## W
 
