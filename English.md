@@ -224,6 +224,7 @@
 | denote                                | 表示                                                   |
 | donation                              | 捐赠                                                   |
 | detach                                | 分离                                                   |
+| determine                             | 查明、测定                                             |
 | determinstic timing                   | 确定性时机                                             |
 | decoration                            | 装饰                                                   |
 | dongle                                | 加密狗                                                 |
@@ -278,6 +279,7 @@
 | DSP(Diagnostic Service Processor)     | 诊断服务处理                                           |
 | degraded                              | 降级，退化的                                           |
 | devoted to                            | 致力于                                                 |
+| depicting                             | 绘画，绘制                                             |
 
 ## E
 
@@ -456,6 +458,7 @@
 | ITCM(Instruction Tightly-Coupled Memory) | 指令紧耦合寄存器(存储指令代码、低延迟、0等待周期，可配置ECC) |
 | DTCM(Data Tightly-Coupled Memory)        | 数据紧耦合寄存器(存储数据、0等待周期、低延迟、可配置ECC)     |
 | iterative                                | 反复的、迭代的                                               |
+| introspection                            | 反省、内省                                                   |
 
 ## K
 
@@ -797,6 +800,7 @@
 | synopsis               | 概要，大纲，梗概                                                        |
 | SDU(Service Data Unit) | 服务数据单元,同一协议层之间传递的用户服务数据（未经本层处理的原始数据） |
 | spawn                  | 大量生产                                                                |
+| scale                  | 改变...的大小，攀登，规模，等级，比例尺，标度                           |
 
 ## T
 

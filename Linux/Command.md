@@ -2322,3 +2322,6 @@ _sbrk (ptrdiff_t incr)
 
 001. `socat` 工具完成端口重映射
      sudo socat TCP-LISTEN:80,bind=192.168.137.131,fork,reuseaddr TCP:192.168.61.11:80
+
+001. `magick` 工具转换图片到 pdf
+   1. ``magick abc.jpg -quality 90 -page A4 def.pdf``
