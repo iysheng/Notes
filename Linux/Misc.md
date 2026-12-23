@@ -1346,6 +1346,7 @@ CDN是构建在网络之上的内容分发网络，依靠部署在各地的边�
 
 1. affinity
    1. 复制 format ， 粘贴 format，使用侧边栏的 **Style Picker** 工具
+   1. 修改画布大小 `Document->Setup->Resize->Canvas` 可以保证文档不会出现缩放
 
 1. aplay 和 arecord 可以分别用来测试扬声器和麦克风，可能还要配合 alsamixer 工具选择对应的声卡。
 

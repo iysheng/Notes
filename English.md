@@ -108,6 +108,7 @@
 | backbone              | 主干，基础，算法中，一般指基础网络结构                     |
 | barometer             | 气压计                                                     |
 | billion               | 十亿                                                       |
+| bumper                | 保险杠                                                     |
 
 ## C
 
@@ -560,8 +561,9 @@
 | overall                                | 全部的                 |
 | object Orientation                     | 面向对象               |
 | obstacle                               | 障碍                   |
+| obstacle avoidance                     | 避障                   |
 | optimal                                | 最佳的                 |
-| On-the-Go                              |                        |
+| On-the-Go                              | 忙个不停               |
 | observer                               | 观察者                 |
 | occasion                               | 场合                   |
 | on-the-fly image encryption/decryption | 即时镜像加密，解密     |
