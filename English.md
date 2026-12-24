@@ -460,6 +460,7 @@
 | DTCM(Data Tightly-Coupled Memory)        | 数据紧耦合寄存器(存储数据、0等待周期、低延迟、可配置ECC)     |
 | iterative                                | 反复的、迭代的                                               |
 | introspection                            | 反省、内省                                                   |
+| (IMU)Inertial Measurement Unit           | 惯性测量装置                                                 |
 
 ## K
 
@@ -482,6 +483,7 @@
 | LHS             | left-hand side，左边数据                       |
 | LFW             | Labelled Fces in the Wild ，野外标记人脸数据集 |
 | laser           | 激光雷达                                       |
+| linkage         | 联动                                           |
 
 ## M
 
@@ -578,6 +580,7 @@
 | oriented                               | 定向                   |
 | opaque                                 | 不透明的               |
 | onging                                 | 不间断的               |
+| odometer                               | 里程计                 |
 
 ## P
 
