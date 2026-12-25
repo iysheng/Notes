@@ -1499,3 +1499,6 @@ CDN是构建在网络之上的内容分发网络，依靠部署在各地的边�
    ```
    安装之后，重启 zed, 一般会自动安装，检查方法是在 zed 的 setting 选项，搜索 mcp 确认对应的 drawio-mcp-server 这个 mcp 是否正常启动，如果不正常启动，可以尝试在 terminal 手动运行 `npx drawio-mcp-server --editor` 手动运行测试是否正常，首次运行时会自动下载相关的依赖文件，可以在首次运行时分析无法正常启动的原因，安装成功之后，重新启动 zed 再去 settings 的 mcp 条目检查对应的 mcp 是否正常启动。
 - [drawio-mcp](https://github.com/jgraph/drawio-mcp) drawio 插件，官方的未测试，根据查询的资料，建议选 drawio-mcp-server
+
+
+带 BOM 的 ``UTF-8 编码`` 表示在文件的开头有这三个字节``EF BB BF``标识这是一个 ``UTF-8 编码`` 编码的文件，无 BOM 的 ``UTF-8 编码`` 就是没有这三个字节 ``EF BB BF``，在 windows 系统中如果没有 BOM 可能有些文件不能被正常识别为 ``UTF-8``。
