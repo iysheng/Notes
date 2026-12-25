@@ -655,6 +655,8 @@ xlicp -i file # 复制 file 文件的内容到 X master session，使用鼠标�
 
     1. `pip install cmakelang` 会安装 cmake-format 来 format CMakeLists.txt 使用指令 `cmake-format CMakeLists.txt` 或者 `cmake-format -i CMakeLists.txt` 直接修改 CMakeLists.txt
 
+    1. ``cmake --install .`` 使用安装的方式会在编译目录下输出文件``install_manifest.txt``，卸载时使用 ``sudo xargs rm -f < install_manifest.txt``
+
 01. Linux LVM 文件系统一般概念
 
     1. 基本概念缩写
@@ -2322,6 +2324,6 @@ _sbrk (ptrdiff_t incr)
 
 001. `socat` 工具完成端口重映射
      sudo socat TCP-LISTEN:80,bind=192.168.137.131,fork,reuseaddr TCP:192.168.61.11:80
-
+001. ``npx --yes vsdx-kit convert "a.drawio" -o "b.vsdx"`` # 转换制定的 drawio 文件为 visio
 001. `magick` 工具转换图片到 pdf
    1. ``magick abc.jpg -quality 90 -page A4 def.pdf``
